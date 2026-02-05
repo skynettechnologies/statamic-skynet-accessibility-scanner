@@ -1,0 +1,44 @@
+{
+    "name": "skynettechnologies/statamic-skynet-accessibility-scanner",
+    "description": "Scan, monitor, and identify website accessibility issues across WCAG 2.0, 2.1, 2.2, ADA, Section 508, EN 301 549, UK Equality Act, Australian DDA, and Canada ACA. Get simple issue highlights with recommended fixes.",
+    "type": "statamic-addon",
+    "keywords": [
+        "statamic",
+        "framework",
+        "laravel",
+        "accessibility",
+        "wcag",
+        "scanner"
+    ],
+    "autoload": {
+        "psr-4": {
+            "Skynettechnologies\\SkynetAccessibilityScanner\\": "src"
+        }
+    },
+    "authors": [
+        {
+            "name": "Skynet Technologies USA LLC",
+            "email": "developer3@skynettechnologies.com",
+            "role": "Developer",
+            "homepage": "https://skynettechnologies.com"
+        }
+    ],
+    "support": {
+        "email": "hello@skynettechnologies.com"
+    },
+    "require": {
+        "statamic/cms": "^5.0 || ^6.0"
+    },
+    "extra": {
+        "statamic": {
+            "name": "SkynetAccessibility Scanner",
+            "description": "Scan, monitor, and identify website accessibility issues across WCAG 2.0, 2.1, 2.2, ADA, Section 508, EN 301 549, UK Equality Act, Australian DDA, and Canada ACA. Get simple issue highlights with recommended fixes."
+        },
+        "laravel": {
+            "providers": [
+                "Skynettechnologies\\SkynetAccessibilityScanner\\ServiceProvider"
+            ]
+        }
+    },
+    "license": "MIT"
+}
