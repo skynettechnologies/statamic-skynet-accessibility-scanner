@@ -1,118 +1,134 @@
-# SkynetAccessibility Scanner: Statamic Extension
+SkynetAccessibility Scanner is a powerful Statamic accessibility testing and scanning extension designed to help organizations identify, monitor, and fix accessibility issues across their websites. It enables businesses, agencies, and government organizations to maintain compliance with global accessibility standards while improving user experience for all visitors.
 
-The **SkynetAccessibility Scanner Application** is a powerful **Accessibility Testing Tool** and **Accessibility Scanning Software** that enables organizations, businesses, government entities, and individuals to proactively scan, monitor, and remediate accessibility compliance issues. It functions as both an **Accessibility Checker** and **Accessibility Compliance Testing Software**, ensuring websites and applications meet global and regional accessibility standards.
+Built for Statamic, this extension provides automated scanning, detailed reporting, and continuous monitoring - making accessibility management simple and scalable.
 
-It supports compliance with **WCAG 2.0, 2.1, 2.2, ADA, Section 508, European EN 301 549, UK Equality Act, Australian DDA, Canada ACA, and European countries accessibility standards (such as Germany BITV 2.0, France RGAA, Spain UNE 139803, and Italy Stanca Act)**. With user-friendly issue highlighting and remediation recommendations, even non-technical users can resolve accessibility challenges effectively.
+[**Start 10-Days Free Trial!**](https://skynetaccessibilityscan.com/trial-subscription)
 
-This tool is designed for:
+## Why use Automated Statamic accessibility monitoring plugin - SkynetAccessibility Scanner?
 
-- Businesses of all sizes
-- Enterprises
-- Government entities
-- Website owners
-- E-commerce platforms
-- Development and maintenance agencies
+Accessibility is not a one-time task. With evolving standards and legal requirements, websites require continuous monitoring and improvements. This extension helps you:
 
-[**Start your 10-Day Free Trial today!**](https://skynetaccessibilityscan.com/trial-subscription)
+-   Detect accessibility issues automatically
+-   Track compliance across multiple pages
+-   Prioritize fixes with actionable recommendations
+-   Maintain long-term accessibility compliance
 
-## Why SkynetAccessibility Scanner?
+It acts as both an accessibility checker and compliance testing tool, helping teams proactively manage accessibility risks.
 
-In today’s digital world, **Accessibility Testing** isn’t a one-time task. Evolving standards and regulations require continuous monitoring and compliance. This solution empowers organizations to **detect, track, and remediate accessibility violations** across websites, web applications, and documents using advanced **Accessibility Scanning Software**.
+## Features
 
-With proactive monitoring, you can ensure that your digital properties remain inclusive and accessible, while minimizing compliance risks.
+-   Automated Accessibility Scanning.
+-   Detailed Automated generated reports with severity levels, issues descriptions, and clear remediation guidance.
+-   Sitemap-Based Scanning and Monitoring
+-   Multi Resolution Monitoring
+-   Set up weekly, monthly, or quarterly scheduled ongoing accessibility compliance monitoring
+-   Supports scanning in 190+ languages, making it ideal for global websites.
+-   Seamlessly integrates with the All in One Accessibility dashboard for centralized management.
 
-## Key Features
+### Supported Global Accessibility Compliance Standards
 
-- **Accessibility Testing** – Automated scanning and issue detection with actionable guidance.
-- **Accessibility Checker** – Highlights issues and suggests fixes for developers and content editors.
-- **10-Days Free Trial** – Get started risk-free. Subscriptions auto-convert after trial, with pay-later flexibility.
-- **Flexible Subscription** – Cancel anytime with no hidden fees.
-- **Sitemap-Based Monitoring** – Automatically scans website pages based on sitemap.
-- **Automated Comprehensive Website Scanning** – Detect WCAG, ADA, Section 508, EN 301 549, and other compliance violations within 24 hours of setup.
-- **Scheduled Monitoring** – Automate scans weekly, monthly, or quarterly.
-- **Auto-Generated Scan Reports** – Detailed reports with severity levels, recommendations, and compliance tracking.
-- **Multi-Language Support** – Scanning and monitoring available in 40+ languages.
-- **Integration with All in One Accessibility® Dashboard** – Centralized insights and controls.
-- **Optional Add-Ons** – Enhance compliance with custom add-ons.
-- **Accessibility Compliance Testing Software** features for enterprise workflows and audit trails.
-- **Accessibility Scanning Monitoring Application** supports API-based integrations for automation and reporting.
+-   WCAG 2.0, 2.1, 2.2
+-   ADA
+-   Section 508
+-   EAA EN 301 549 (EU)
+-   UK Equality Act
+-   Australian DDA
+-   Canada ACA
+-   Ontario AODA
+-   California Unruh
+-   Israeli Standard 5568
+-   Germany BITV 2.0
+-   France RGAA
+-   Spain UNE 139803
+-   Italy Stanca Act
+-   Indian RPD Act
+-   GIGW 3.0
+-   Brazilian Inclusion law LBI 13.146/2015
+-   Japan JIS X 8341
 
-## Compliance Standards Supported
+### Key Benefits for Statamic Users
 
-- WCAG 2.0, 2.1, 2.2
-- ADA
-- Section 508
-- EN 301 549 (EU)
-- UK Equality Act
-- Australian DDA
-- Canada ACA
+-   Works directly within the Statamic ecosystem
+-   Reduces manual accessibility testing efforts
+-   Helps improve user experience for people with disabilities
+-   Supports legal and compliance requirements
+-   Scales across multiple Statamic websites and projects
 
-### European Countries Accessibility Standards
+Explore the full capabilities of the accessibility monitoring Statamic extension. Flexible plans allow to evaluate website accessibility requirements.
 
-Our SkynetAccessibility Scanner Application aligns with European country-level accessibility requirements, including (but not limited to):
+### Pricing
 
-- **Germany** — BITV 2.0 (Barrierefreie Informationstechnik-Verordnung)
-- **France** — RGAA (Référentiel Général d’Amélioration de l’Accessibilité)
-- **Spain** — UNE 139803 (Spanish accessibility technical standard)
-- **Italy** — Stanca Act (Legislative Decree on Accessibility of ICT)
-- **Netherlands** — Tijdelijke richtlijn / Nederland accessibility requirements (aligns with EN 301 549)
-- **Sweden** — Swedish regulations aligned with EU accessibility directives
-- **Poland, Belgium, Portugal, Ireland, Greece, Czechia** — national implementations that map to EN 301 549 / WCAG requirements
+-   10 Days free trial
+
+#### Single Site
+
+-   Small Site (Up to 25 pages): $9 Per Month
+-   Medium Site (Up to 250 pages): $19 per month
+-   Large Site (Up to 1000 pages): $89 per month
+-   Extra Large Site (Up to 2500 pages): 199 per month
+
+#### Multi-site
+
+-   Silver (3 websites up to 1500 pages): $129 per month
+-   Gold (5 websites up to 2500 pages): $219 per month
+-   Platinum (10 websites up to 5000 pages): $399 per month
+
+### Paid Add-ons
+
+-   Manual Accessibility Audit Report
+-   Manual Accessibility Remediation
+-   PDF/Document Accessibility Remediation
+-   VPAT Report/Accessibility Conformance Report (ACR)
+
+## How does Statamic accessibility scanning and monitoring work?
+
+-   **Scan Your Website** – Run automated scans to detect accessibility issues with our Accessibility Testing Tool.
+-   **Review Reports** – Access prioritized issue lists with remediation recommendations.
+-   **Monitor & Maintain** – Keep your website accessible with ongoing monitoring using the Accessibility Scanning Monitoring Application.
+
+## Getting Started with SkynetAccessibility Scanner
+
+-   Visit [WCAG Accessibility Scanning and Monitoring](https://www.skynettechnologies.com/accessibility-scanning-and-monitoring)
+-   Request a demo or [sign up for a free trial](https://skynetaccessibilityscan.com/trial-subscription) to explore accessibility scanning features.
+-   Configure website domains and customize accessibility scan settings.
+-   Start monitoring WCAG compliance, track accessibility issues, and download a detailed audit report.
 
 ## Installation
 
 ### Prerequisites
 
-- **Statamic** version **5.0+ or 6.0+**
-- **PHP** 8.1+
+-   **Statamic** version **5.0+ or 6.0+**
+-   **PHP** 8.1+
 
 ### Steps
 
-You can install this addon with two ways.
+You can install this addon in two ways.
 
-    1.   You can search for this addon in the `Tools > Addons` section of the Statamic control panel.
-    2.   click install.
+```
+1.   You can search for this addon in the `Tools > Addons` section of the Statamic control panel.
+2. Click Install.
 
-or run the following command from your project root:
-
-``` bash
-composer require skynettechnologies/statamic-skynet-accessibility-scanner
 ```
 
-To publish assets run the following command from your project root:
+Or run the following command from your project root:
 
-``` bash
+```bash
+composer require skynettechnologies/statamic-skynet-accessibility-scanner
+
+```
+
+To publish assets, run the following command from your project root:
+
+```bash
 php artisan vendor:publish --tag=skynettechnologies/statamic-skynet-accessibility-scanner-assets
+
 ```
 
 ## Configuration
 
-1. Go to **Tools**.
-2. Locate *SkynetAccessibility Scanner* and click **Open**.
-3. Start scans to automatically generate accessibility reports.
-
-## How It Works
-
-1. **Scan Your Website** – Run automated scans to detect accessibility issues with our Accessibility Testing Tool.
-2. **Review Reports** – Access prioritized issue lists with remediation recommendations.
-3. **Monitor & Maintain** – Keep your website accessible with ongoing monitoring using the Accessibility Scanning Monitoring Application.
-
-## Getting Started
-
-1. Visit [Skynet Technologies Accessibility Monitoring](https://www.skynettechnologies.com/accessibility-scanning-and-monitoring).
-2. Request a demo or sign up for a free [trial](https://skynetaccessibilityscan.com/trial-subscription).
-3. Configure domains and scan settings.
-4. Start monitoring accessibility compliance and download reports.
-
-## Who Can Benefit?
-
-- Website Owners & Businesses
-- Developers & Web Agencies
-- Digital Marketing & SEO Professionals
-- Government & Public Sector Organizations
-- Legal & Compliance Teams
-- Advocacy & Accessibility-Focused Organizations
-- E-commerce & SaaS Platforms
+1.  Go to **Tools**.
+2.  Locate **SkynetAccessibility Scanner** and click **Open**.
+3.  Start scans to automatically generate accessibility reports.
 
 ## CORS Policy Configuration
 
@@ -124,12 +140,12 @@ To avoid CORS policy issues, ensure the following URLs are allowed in your websi
 
 ## Instructions
 
-1. Update your server's CORS configuration to include these URLs.
-2. Ensure wildcard subdomains (`*`) are supported where necessary.
-3. Verify the application functionality by testing requests to these domains.
-4. If issues persist, consult the documentation for CORS configuration guidance.
+1.  Update your server's CORS configuration to include these URLs.
+2.  Ensure wildcard subdomains (`*`) are supported where necessary.
+3.  Verify the application functionality by testing requests to these domains.
+4.  If issues persist, consult the documentation for CORS configuration guidance.
 
-## Screenshots
+# Screenshots
 
 ![SkynetAccessibility_Scanner_Image_1](https://www.skynettechnologies.com/sites/default/files/SkynetAccessibilityScanner/SkynetAccessibility_Scanner_Image_1.jpg)  
 ![SkynetAccessibility_Scanner_Image_2](https://www.skynettechnologies.com/sites/default/files/SkynetAccessibilityScanner/SkynetAccessibility_Scanner_Image_2.jpg)
@@ -138,7 +154,7 @@ To avoid CORS policy issues, ensure the following URLs are allowed in your websi
 
 ## Video
 
-[![SkynetAccessibility Scanner](https://img.youtube.com/vi/xhLKR0FuKJc/0.jpg)](https://www.youtube.com/watch?v=xhLKR0FuKJc)
+[![SkynetAccessibility Scanner](https://img.youtube.com/vi/g0RNlTOQImY/0.jpg)](https://www.youtube.com/watch?v=g0RNlTOQImY)
 
 ## Submit a Support Request
 
@@ -146,8 +162,7 @@ Please visit our **[support page](https://www.skynettechnologies.com/report-acce
 
 ## Send Us an Email
 
-Alternatively, you can send an email to our support team:  
-**[hello@skynettechnologies.com](mailto:hello@skynettechnologies.com)**
+Alternatively, you can send an email to our support team: **[hello@skynettechnologies.com](mailto:hello@skynettechnologies.com)**
 
 ## Accessibility Partnership Opportunities
 
@@ -163,4 +178,4 @@ For more details, please visit **[Accessibility Partnership Opportunities Page](
 
 ## Credits
 
-This **Accessibility Scanning Monitoring Application** is developed and maintained by **[Skynet Technologies USA LLC](https://www.skynettechnologies.com)**
+This **Accessibility Scanning Monitoring Application** is developed and maintained by **[Skynet Technologies USA LLC](https://www.skynettechnologies.com/)**
