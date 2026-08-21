@@ -1550,6 +1550,273 @@ a {
     display: none;
 }
 
+#monthlyclass {
+    display: block;
+}
+
+#annualclass {
+    display: none;
+}
+
+/* ───────────────────────────────────────────── EMAIL TOGGLE — exact styles from the module ───────────────────────────────────────────── */
+/* Wrapper — hidden by default;
+ shown when no email is set */
+ 
+.userform {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 4px 24px rgba(66, 0, 131, .10);
+    width: 100%;
+    max-width: 680px;
+    overflow: hidden;
+    border: 1.5px solid #e8daff;
+    margin: 20px auto;
+}
+#skynetEmailToggleWrapper {
+    /* display:none is set inline;
+     JS or demo-init sets display:block */
+}
+.skynet-email-toggle-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    background: #f8f4ff;
+    border-bottom: 1.5px solid transparent;
+    transition: border-color 0.2s;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+#skynetEmailToggleWrapper.skynet-form-open .skynet-email-toggle-bar {
+    border-bottom-color: #e0cfff;
+}
+.skynet-email-toggle-label {
+    font-size: 17px;
+    color: #420083;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+.skynet-email-toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 18px;
+    background: #420083;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    white-space: nowrap;
+}
+.skynet-email-toggle-btn:hover {
+    background: #5a00b3;
+}
+.skynet-email-toggle-btn:active {
+    transform: scale(0.97);
+}
+/* Rotate arrow when open */
+#skynetEmailToggleWrapper.skynet-form-open #skynetEmailToggleArrow {
+    transform: rotate(180deg);
+}
+/* Collapsible form panel */
+.skynet-email-form-panel {
+    background: #fff;
+    padding: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+.skynet-email-form-inner {
+    padding: 24px 28px 20px;
+}
+.skynet-email-form-title {
+    margin: 0 0 18px 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #420083;
+}
+.skynet-email-form-error {
+    background: #fff5f5;
+    border: 1px solid #fc8181;
+    color: #c53030;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+.skynet-email-form-success {
+    background: #f0fff4;
+    border: 1px solid #68d391;
+    color: #276749;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+.skynet-email-form-row {
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.skynet-email-form-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+}
+.skynet-email-form-input {
+    width: 100%;
+    max-width: 440px;
+    padding: 10px 14px;
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #222;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+    outline: none;
+    background: #fafafa;
+}
+.skynet-email-form-input:focus {
+    border-color: #420083;
+    box-shadow: 0 0 0 3px rgba(66, 0, 131, 0.12);
+    background: #fff;
+}
+.skynet-email-form-input.skynet-input-error {
+    border-color: #e53e3e;
+    box-shadow: 0 0 0 3px rgba(229, 62, 62, 0.10);
+}
+.skynet-email-form-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 8px;
+}
+.skynet-email-save-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 26px;
+    background: #420083;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.skynet-email-save-btn:hover {
+    background: #5a00b3;
+}
+.skynet-email-save-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+/* Spinner animation */
+@keyframes skynet-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+.skynet-email-cancel-btn {
+    padding: 10px 18px;
+    background: transparent;
+    color: #666;
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s;
+}
+.skynet-email-cancel-btn:hover {
+    border-color: #420083;
+    color: #420083;
+}
+@media (max-width: 600px) {
+    .skynet-email-toggle-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .skynet-email-form-inner {
+        padding: 16px;
+    }
+    .skynet-email-save-btn, .skynet-email-cancel-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    .skynet-email-form-actions {
+        flex-direction: column;
+    }
+}
+/* ── Demo controls (not part of production component) ── */
+.demo-controls {
+    max-width: 680px;
+    width: 100%;
+    margin-top: 28px;
+    background: #1a1a2e;
+    border-radius: 12px;
+    padding: 20px 24px;
+    color: #c8b8ff;
+    font-size: 13px;
+}
+.demo-controls h3 {
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #7c5cbf;
+    margin-bottom: 14px;
+}
+.demo-controls p {
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+.demo-controls code {
+    background: #2d1f4e;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-family: "rubik', sans-serif";
+    font-size: 12px;
+    color: #d6b4fc;
+}
+.demo-btn-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 16px;
+}
+.demo-reset-btn {
+    padding: 8px 18px;
+    background: #420083;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.demo-reset-btn:hover {
+    background: #5a00b3;
+}
+.demo-simulate-btn {
+    padding: 8px 18px;
+    background: transparent;
+    color: #c8b8ff;
+    border: 1.5px solid #420083;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+.demo-simulate-btn:hover {
+    background: #420083;
+    color: #fff;
+}
+
 
 /* for dark mode css*/
 

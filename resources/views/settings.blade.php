@@ -20,14 +20,160 @@
 <div class="container">
     <div class="row">
         <div class="col-xs-12 margin-top">
+            <div class="userform"
+                 style="@if(!empty($data['user_email']) && substr($data['user_email'], 0, 9) !== 'no-reply@') display:none; @endif">
+                <!-- Email Registration Toggle Wrapper -->
+                <div id="skynetEmailToggleWrapper" style="display:block;">
+            
+                    <!-- Toggle Bar -->
+                    <div class="skynet-email-toggle-bar">
+            
+                        <span class="skynet-email-toggle-label">
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                 width="18"
+                                 height="18"
+                                 fill="none"
+                                 viewBox="0 0 24 24"
+                                 style="vertical-align:middle;margin-right:6px;">
+                                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9
+                                2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"
+                                      fill="#420083"/>
+                            </svg>
+            
+                            Please Enter Your Email for further Scanning Reports.
+                        </span>
+            
+                        <button
+                            id="skynetEmailToggleBtn"
+                            class="skynet-email-toggle-btn"
+                            type="button"
+                            onclick="window._skynetToggleEmailForm(event)">
+            
+                            <span id="skynetEmailToggleBtnText">
+                                Add Email
+                            </span>
+            
+                            <svg id="skynetEmailToggleArrow"
+                                 xmlns="http://www.w3.org/2000/svg"
+                                 width="12"
+                                 height="12"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 style="margin-left:6px;transition:transform .25s;">
+            
+                                <path d="M7 10l5 5 5-5H7z"
+                                      fill="currentColor"/>
+                            </svg>
+            
+                        </button>
+            
+                    </div>
+            
+                    <!-- Email Form -->
+                    <div id="skynetEmailFormPanel"
+                         class="skynet-email-form-panel"
+                         style="display:none;">
+            
+                        <div class="skynet-email-form-inner">
+            
+                            <h3 class="skynet-email-form-title">
+                                Register Your Details
+                            </h3>
+            
+                            <div id="skynetEmailFormError"
+                                 class="skynet-email-form-error"
+                                 style="display:none;"></div>
+            
+                            <div id="skynetEmailFormSuccess"
+                                 class="skynet-email-form-success"
+                                 style="display:none;"></div>
+            
+                            <div class="skynet-email-form-row">
+            
+                                <label class="skynet-email-form-label"
+                                       for="skynetRegName">
+                                    Full Name
+                                    <span style="color:#e53e3e;">*</span>
+                                </label>
+            
+                                <input
+                                    id="skynetRegName"
+                                    class="skynet-email-form-input"
+                                    type="text"
+                                    placeholder="Enter your full name"
+                                    autocomplete="name">
+            
+                            </div>
+            
+                            <div class="skynet-email-form-row">
+            
+                                <label class="skynet-email-form-label"
+                                       for="skynetRegEmail">
+                                    Email Address
+                                    <span style="color:#e53e3e;">*</span>
+                                </label>
+            
+                                <input
+                                    id="skynetRegEmail"
+                                    class="skynet-email-form-input"
+                                    type="email"
+                                    placeholder="Enter your email address"
+                                    autocomplete="email">
+            
+                            </div>
+            
+                            <div class="skynet-email-form-actions">
+            
+                                <button
+                                    id="skynetRegSaveBtn"
+                                    class="skynet-email-save-btn"
+                                    type="button"
+                                    onclick="window._skynetSaveEmail(event)">
+            
+                                    <span id="skynetRegSaveBtnText">
+                                        Save
+                                    </span>
+            
+                                    <svg id="skynetRegSaveSpinner"
+                                         xmlns="http://www.w3.org/2000/svg"
+                                         width="16"
+                                         height="16"
+                                         viewBox="0 0 24 24"
+                                         fill="none"
+                                         style="display:none;margin-left:8px;animation:skynet-spin .8s linear infinite;">
+            
+                                        <circle
+                                            cx="12"
+                                            cy="12"
+                                            r="10"
+                                            stroke="currentColor"
+                                            stroke-width="3"
+                                            stroke-dasharray="31.4"
+                                            stroke-dashoffset="10"/>
+            
+                                    </svg>
+            
+                                </button>
+            
+                                <button
+                                    class="skynet-email-cancel-btn"
+                                    type="button"
+                                    onclick="window._skynetToggleEmailForm(event)">
+                                    Cancel
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        <!-- ═══ END OF COMPONENT ═══ -->
             <!-- Section 1-->
             <div id="section1">
-                {{--<a href="#main-content" class="visually-hidden focusable skip-link"> Skip to main content </a>--}}
                 <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
                     <div id="page-wrapper">
                         <div id="page">
                             <div id="main-wrapper" class="layout-main-wrapper clearfix">
-                                <div id="main-content" class="container">
+                                <div id="main" class="container">
                                     <div class="row row-offcanvas row-offcanvas-left clearfix access-check">
                                         <main class="main-content col" id="content" role="main">
                                             <section class="section">
@@ -45,7 +191,7 @@
                                                                             {{-- ✅ Scan Score Card --}}
                                                                             <div class="status-card">
                                                                                 <span class="status-title">Scan Score</span>
-                                                                                @if(!empty($data['is_expired'] && $data['is_expired'] == 1))
+                                                                                @if(!empty($data['is_expired']) && $data['is_expired'] == 1)
                                                                                     <span class="status-value status-inactive">N/A</span>
                                                                                 @elseif(($data['scan_violation_total'] ?? 0) == 0)
                                                                                     <span class="status-value status-inactive">N/A</span>
@@ -652,6 +798,237 @@
         document.getElementById("section2").style.display = "none";
         document.getElementById("section1").style.display = "block";
     }
+    
+     
+    /**
+		 * _skynetToggleEmailForm
+		 * Show or hide the email registration form panel (accordion toggle).
+		 */
+		window._skynetToggleEmailForm = function _skynetToggleEmailForm(e) {
+			if (e) e.preventDefault();
+
+			const wrapper = document.getElementById('skynetEmailToggleWrapper');
+			const panel   = document.getElementById('skynetEmailFormPanel');
+			if (!wrapper || !panel) return;
+
+			const isOpen = wrapper.classList.contains('skynet-form-open');
+			if (isOpen) {
+				panel.style.display = 'none';
+				wrapper.classList.remove('skynet-form-open');
+			} else {
+				panel.style.display = 'block';
+				wrapper.classList.add('skynet-form-open');
+				// Clear previous messages on each open
+				const errEl = document.getElementById('skynetEmailFormError');
+				const okEl  = document.getElementById('skynetEmailFormSuccess');
+				if (errEl) errEl.style.display = 'none';
+				if (okEl)  okEl.style.display  = 'none';
+			}
+		};
+
+		/**
+		 * _skynetSaveEmail
+		 * Validate name + email, then call registerDomain() API.
+		 * On success: hide the entire toggle wrapper (email is now set).
+		 *
+		 * NOTE: In production this calls the real registerDomain() function
+		 * which posts FormData to skynetaccessibilityscan.com.
+		 * In this standalone demo it calls _demoRegisterDomain() instead.
+		 */
+
+		window._skynetSaveEmail = async function _skynetSaveEmail(e) {
+			if (e) e.preventDefault();
+
+			const nameInput  = document.getElementById('skynetRegName');
+			const emailInput = document.getElementById('skynetRegEmail');
+			const errEl      = document.getElementById('skynetEmailFormError');
+			const okEl       = document.getElementById('skynetEmailFormSuccess');
+			const saveBtn    = document.getElementById('skynetRegSaveBtn');
+			const saveTxt    = document.getElementById('skynetRegSaveBtnText');
+			const spinner    = document.getElementById('skynetRegSaveSpinner');
+
+			// Clear previous error state
+			[nameInput, emailInput].forEach(el => el && el.classList.remove('skynet-input-error'));
+			if (errEl) errEl.style.display = 'none';
+			if (okEl)  okEl.style.display  = 'none';
+
+			// ── Validate ──
+			const name  = (nameInput  && nameInput.value.trim())  || '';
+			const email = (emailInput && emailInput.value.trim()) || '';
+			let hasError = false;
+
+			if (!name) {
+				nameInput && nameInput.classList.add('skynet-input-error');
+				hasError = true;
+			}
+			const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+			if (!email || !emailRe.test(email)) {
+				emailInput && emailInput.classList.add('skynet-input-error');
+				hasError = true;
+			}
+			if (hasError) {
+				if (errEl) {
+					errEl.textContent = 'Please enter a valid name and email address.';
+					errEl.style.display = 'block';
+				}
+				return;
+			}
+
+			// ── Show loading state ──
+			if (saveBtn) saveBtn.disabled = true;
+			if (saveTxt) saveTxt.textContent = 'Saving…';
+			if (spinner) spinner.style.display = 'inline-block';
+
+			try {
+				const websiteUrl = window.location.origin;
+				let domain = '';
+				try { domain = new URL(websiteUrl).hostname; }
+				catch (_) { domain = websiteUrl.replace(/^https?:\/\//, '').split('/')[0]; }
+
+				const userInfo = { name, email };
+
+				// In production: await registerDomain(websiteUrl, userInfo, domain);
+				// In this demo:
+				await _skynetRegisterUser(websiteUrl, userInfo, domain);
+
+				// ── Success ──
+				if (okEl) {
+					okEl.textContent = 'Email registered successfully!';
+					okEl.style.display = 'block';
+				}
+				setTimeout(function () {
+					const wrapper = document.getElementById('skynetEmailToggleWrapper');
+					const parent = wrapper?.closest('.userform');
+					const divider = document.querySelector('.divider');
+
+					if (parent) {
+						parent.style.display = 'none';
+					}
+
+					if (divider) {
+						divider.style.display = 'none';
+					}
+				}, 1200);
+
+			} catch (err) {
+				const msg = (err && err.message) ? err.message : 'Registration failed. Please try again.';
+				if (errEl) {
+					errEl.textContent = msg;
+					errEl.style.display = 'block';
+				}
+			} finally {
+				if (saveBtn) saveBtn.disabled = false;
+				if (saveTxt) saveTxt.textContent = 'Save & Register';
+				if (spinner) spinner.style.display = 'none';
+			}
+		};
+
+		/**
+		 * _skynetHandleEmailToggle
+		 * Called after user-info fetch. Shows wrapper if email is missing/fallback.
+		 */
+		function _skynetHandleEmailToggle(userInfoResponse) {
+			const wrapper = document.getElementById('skynetEmailToggleWrapper');
+			if (!wrapper) return;
+
+			const parent = wrapper.closest('.userform');
+			const email = userInfoResponse?.email || "";
+			const isFallback =
+					!email ||
+					email.startsWith("no-reply@");
+
+			if (parent) {
+				parent.style.display = isFallback ? "block" : "none";
+			}
+		}
+
+		/* ─────────────────────────────────────────────
+           DEMO HELPERS — not part of the production module
+        ───────────────────────────────────────────── */
+
+		/** Simulates a 1.2 s network delay, then resolves successfully */
+		function _skynetRegisterUser(websiteUrl, userInfo, domain) {
+
+            if (!window.appData || !appData.websiteId || !appData.userId) {
+                return Promise.reject(new Error("Missing appData (websiteId/userId)"));
+            }
+        
+            const body = new URLSearchParams({
+                website_id: appData.websiteId,
+                user_id: appData.userId,
+                name: userInfo.name,
+                email: userInfo.email,
+            });
+            console.log("appData:", window.appData);
+            return fetch("https://skynetaccessibilityscan.com/api/update-user", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/x-www-form-urlencoded",
+                },
+                body: body,
+            })
+            .then(async res => {
+                const text = await res.text();
+        
+                try {
+                    const json = JSON.parse(text);
+        
+                    if (!res.ok) {
+                        throw new Error(json.message || "API Error");
+                    }
+        
+                    return json;
+        
+                } catch (e) {
+                    console.error("Invalid response:", text);
+                    throw new Error("Invalid server response");
+                }
+            });
+        }
+
+		function skynetReset() {
+			const wrapper  = document.getElementById('skynetEmailToggleWrapper');
+			const panel    = document.getElementById('skynetEmailFormPanel');
+			const errEl    = document.getElementById('skynetEmailFormError');
+			const okEl     = document.getElementById('skynetEmailFormSuccess');
+			const nameInp  = document.getElementById('skynetRegName');
+			const emailInp = document.getElementById('skynetRegEmail');
+
+			wrapper.style.display = 'block';
+			panel.style.display   = 'none';
+			wrapper.classList.remove('skynet-form-open');
+			errEl.style.display   = 'none';
+			okEl.style.display    = 'none';
+			nameInp.value         = '';
+			emailInp.value        = '';
+			[nameInp, emailInp].forEach(el => el.classList.remove('skynet-input-error'));
+		}
+
+		function scanSimulateSuccess() {
+			_skynetHandleEmailToggle({ email: 'user@example.com' });
+		}
+
+		function scanSimulateError() {
+			// Temporarily override so it always rejects
+			const orig = window._skynetRegisterUser;
+			window._skynetRegisterUser = () =>
+					new Promise((_, reject) =>
+							setTimeout(() => reject(new Error('Registration failed. Please try again.')), 800));
+
+			// Open the form first if not open
+			const wrapper = document.getElementById('skynetEmailToggleWrapper');
+			if (!wrapper.classList.contains('skynet-form-open')) {
+				window._skynetToggleEmailForm(null);
+			}
+
+			// Fill in valid-looking data so validation passes
+			document.getElementById('skynetRegName').value  = 'Test User';
+			document.getElementById('skynetRegEmail').value = 'test@example.com';
+
+			window._skynetSaveEmail(null).then(() => {
+				window._skynetRegisterUser = orig;
+			});
+		}
 </script>
 
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>

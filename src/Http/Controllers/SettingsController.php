@@ -105,6 +105,8 @@ class SettingsController extends CpController
                     'total_fail_sum' => $row['total_fail_sum'] ?? '',
                     'is_expired' => $row['is_expired'] ?? '',
                 ];
+                $data['user_email'] = $scanDetailResponse['userData']['email'] ?? '';
+                $data['user_id']    = $scanDetailResponse['userData']['id'] ?? '';
             }
 
             // --- 4. Scan Count ---
@@ -116,10 +118,20 @@ class SettingsController extends CpController
             $withRem = $scanCountResponse['scan_details']['with_remediation'] ?? [];
             $withoutRem = $scanCountResponse['scan_details']['without_remediation'] ?? [];
             $widgetPurchased = $scanCountResponse['widget_purchased'] ?? false;
-
-            $data['scan_details'] = [
-                'with_remediation' => ($widgetPurchased ? $withRem : $withoutRem)
-            ];
+            
+            if (
+                $widgetPurchased === false ||
+                $widgetPurchased === "false" ||
+                $widgetPurchased == 0
+            ) {
+                $data['scan_details'] = [
+                    'with_remediation' => $withoutRem,
+                ];
+            } else {
+                $data['scan_details'] = [
+                    'with_remediation' => $withRem,
+                ];
+            }
 
             // --- 5. Package List ---
             $packageResponse = $this->curlPostJson(
